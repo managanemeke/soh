@@ -3,4 +3,5 @@
 
 # include-on-every-level
 !.gitignore
+!readme.md
 
